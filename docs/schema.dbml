@@ -1,0 +1,221 @@
+Table Province {
+  ProvinceID int [pk, increment, note: 'ລະຫັດແຂວງ']
+  ProvinceName varchar(100) [not null, note: 'ຊື່ແຂວງ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນແຂວງ'
+}
+
+Table District {
+  DistrictID int [pk, increment, note: 'ລະຫັດເມືອງ']
+  DistrictName varchar(100) [not null, note: 'ຊື່ເມືອງ']
+  ProvinceID int [not null, ref: > Province.ProvinceID, note: 'ລະຫັດແຂວງ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນເມືອງ'
+}
+
+Table Village {
+  VillageID int [pk, increment, note: 'ລະຫັດບ້ານ']
+  VillageName varchar(100) [not null, note: 'ຊື່ບ້ານ']
+  DistrictID int [not null, ref: > District.DistrictID, note: 'ລະຫັດເມືອງ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນບ້ານ'
+}
+
+Table Parrent {
+  ParrentID int [pk, increment, note: 'ລະຫັດຜູ້ປົກຄອງ']
+  Name varchar(50) [not null, note: 'ຊື່ຜູ້ປົກຄອງ']
+  Gender varchar(50) [not null, note: 'ເພດ']
+  Surname varchar(50) [not null, note: 'ນາມສະກຸນ']
+  Relationship varchar(20) [not null, note: 'ສາຍສຳພັນ']
+  Tel varchar(20) [not null, note: 'ເບີຕິດຕໍ່']
+  Email varchar(50) [note: 'ອີເມວ']
+  VillageID int [not null, ref: > Village.VillageID, note: 'ລະຫັດບ້ານ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຜູ້ປົກຄອງ'
+}
+
+Table Student {
+  ST_ID varchar(10) [pk, note: 'ລະຫັດນັກຮຽນ']
+  ST_Gender varchar(5) [not null, note: 'ເພດ']
+  ST_Name varchar(50) [not null, note: 'ຊື່ນັກຮຽນ']
+  ST_Surname varchar(50) [not null, note: 'ນາມສະກຸນ']
+  ST_Picture longblob [not null, note: 'ຮູບ']
+  ST_DOB date [not null, note: 'ວັນເດືອນປີເກີດ']
+  ST_Tel varchar(20) [not null, note: 'ເບີໂທລະສັບ']
+  ST_Email varchar(50) [note: 'ອີເມວ']
+  ST_Ethnic varchar(50) [not null, note: 'ຊົນເຜົ່າ']
+  ST_Religion varchar(50) [not null, note: 'ສາສະໜາ']
+  BirthVillageID int [not null, ref: > Village.VillageID, note: 'ລະຫັດບ້ານເກີດ']
+  CurrentVillageID int [not null, ref: > Village.VillageID, note: 'ລະຫັດບ້ານຢູ່ປະຈຸບັນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນນັກຮຽນ'
+}
+
+Table StudentParrent {
+  StudentParrentID int [pk, increment, note: 'ລະຫັດຄວາມສຳພັນນັກຮຽນ-ຜູ້ປົກຄອງ']
+  ST_ID varchar(10) [not null, ref: > Student.ST_ID, note: 'ລະຫັດນັກຮຽນ']
+  ParrentID int [not null, ref: > Parrent.ParrentID, note: 'ລະຫັດຜູ້ປົກຄອງ']
+  Relationship varchar(20) [note: 'ສາຍສຳພັນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+
+  indexes {
+    (ST_ID, ParrentID) [unique]
+  }
+  Note: 'ຕາຕະລາງເຊື່ອມໂຍງນັກຮຽນ ແລະ ຜູ້ປົກຄອງ'
+}
+
+Table Teacher {
+  TCH_ID varchar(10) [pk, note: 'ລະຫັດອາຈານ']
+  TCH_Gender varchar(5) [not null, note: 'ເພດ']
+  TCH_Name varchar(50) [not null, note: 'ຊື່ອາຈານ']
+  TCH_Surname varchar(50) [not null, note: 'ນາມສະກຸນ']
+  TCH_Picture longblob [not null, note: 'ຮູບ']
+  TCH_DOB date [not null, note: 'ວັນເດືອນປີເກີດ']
+  TCH_Tel varchar(20) [not null, note: 'ເບີໂທລະສັບ']
+  TCH_Email varchar(50) [not null, note: 'ອີເມວ']
+  TCH_Ethnic varchar(50) [not null, note: 'ຊົນເຜົ່າ']
+  TCH_Religion varchar(50) [not null, note: 'ສາສະໜາ']
+  Degree varchar(20) [not null, note: 'ວຸດການສຶກສາ']
+  Major varchar(50) [not null, note: 'ສາຂາວິຊາ']
+  VillageID int [not null, ref: > Village.VillageID, note: 'ລະຫັດບ້ານ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນອາຈານ'
+}
+
+Table Users {
+  UserID varchar(10) [pk, note: 'ລະຫັດຜູ້ໃຊ້']
+  TCH_ID varchar(10) [not null, unique, ref: - Teacher.TCH_ID, note: 'ລະຫັດອາຈານ']
+  UserName varchar(50) [not null, unique, note: 'ຊື່ຜູ້ໃຊ້']
+  Password varchar(255) [not null, note: 'ລະຫັດຜ່ານ']
+  RefreshToken varchar(255) [note: 'ໂທເຄັນສຳລັບຕໍ່ອາຍຸ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຜູ້ໃຊ້ລະບົບ'
+}
+
+Table Role {
+  RoleID int [pk, increment, note: 'ລະຫັດສິດ']
+  RoleName varchar(50) [not null, unique, note: 'ຊື່ສິດ']
+  Description varchar(255) [note: 'ລາຍລະອຽດສິດ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນສິດຜູ້ໃຊ້'
+}
+
+Table UserRole {
+  UserRoleID int [pk, increment, note: 'ລະຫັດກຳນົດສິດຜູ້ໃຊ້']
+  UserID varchar(10) [not null, ref: > Users.UserID, note: 'ລະຫັດຜູ້ໃຊ້']
+  RoleID int [not null, ref: > Role.RoleID, note: 'ລະຫັດສິດ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+
+  indexes {
+    (UserID, RoleID) [unique]
+  }
+  Note: 'ຕາຕະລາງກຳນົດສິດໃຫ້ຜູ້ໃຊ້'
+}
+
+Table Classroom {
+  ClassID int [pk, increment, note: 'ລະຫັດຫ້ອງຮຽນ']
+  ClassName varchar(20) [not null, note: 'ຊື່ຫ້ອງຮຽນ']
+  Contain int [not null, note: 'ບັນຈຸ']
+  Level varchar(10) [not null, note: 'ຊັ້ນຮຽນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຫ້ອງຮຽນ'
+}
+
+Table Subjects {
+  SubjectID varchar(10) [pk, note: 'ລະຫັດວິຊາ']
+  SubjectName varchar(50) [not null, note: 'ຊື່ວິຊາ']
+  Level varchar(10) [not null, note: 'ຊັ້ນຮຽນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນວິຊາ'
+}
+
+Table SchoolFee {
+  FeeID int [pk, increment, note: 'ລະຫັດຄ່າຮຽນ']
+  Level varchar(10) [not null, note: 'ຊັ້ນຮຽນ']
+  Cost int [not null, note: 'ຄ່າຮຽນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຄ່າຮຽນ'
+}
+
+Table Teach {
+  TeachID int [pk, increment, note: 'ລະຫັດການສອນ']
+  SubjectID varchar(10) [not null, ref: > Subjects.SubjectID, note: 'ລະຫັດວິຊາ']
+  TCH_ID varchar(10) [not null, ref: > Teacher.TCH_ID, note: 'ລະຫັດອາຈານ']
+  ClassID int [not null, ref: > Classroom.ClassID, note: 'ລະຫັດຫ້ອງຮຽນ']
+  Year varchar(20) [not null, note: 'ປີ / ສົກຮຽນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຄູປະຈຳວິຊາ'
+}
+
+Table TeacherRoom {
+  TCR_ID int [pk, increment, note: 'ລະຫັດຄູປະຈຳຫ້ອງ']
+  ClassID int [not null, ref: > Classroom.ClassID, note: 'ລະຫັດຫ້ອງຮຽນ']
+  TCH_ID varchar(10) [not null, ref: > Teacher.TCH_ID, note: 'ລະຫັດອາຈານ']
+  Year varchar(20) [not null, note: 'ສົກຮຽນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຄູປະຈຳຫ້ອງ'
+}
+
+Table Register {
+  Register_ID varchar(10) [pk, note: 'ລະຫັດລົງທະບຽນ']
+  ST_ID varchar(10) [not null, ref: > Student.ST_ID, note: 'ລະຫັດນັກຮຽນ']
+  UserID varchar(10) [not null, ref: > Users.UserID, note: 'ລະຫັດຜູ້ໃຊ້']
+  FeeID int [not null, ref: > SchoolFee.FeeID, note: 'ລະຫັດຄ່າຮຽນ']
+  Year varchar(20) [not null, note: 'ປີຮຽນ']
+  Level varchar(10) [not null, note: 'ຊັ້ນຮຽນ']
+  RegisterDate date [not null, note: 'ວັນທີລົງທະບຽນ']
+  TotalCost int [not null, note: 'ຄ່າຮຽນທັງໝົດ']
+  isPaid bit [not null, default: 0, note: 'ສະຖານະຈ່າຍ']
+  Paid int [not null, default: 0, note: 'ຈ່າຍແລ້ວ']
+  Owe int [not null, default: 0, note: 'ຄ້າງຈ່າຍ']
+  isOwe bit [not null, default: 0, note: 'ສະຖານະຄ້າງຈ່າຍ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນລົງທະບຽນ'
+}
+
+Table Payment {
+  PaymentID int [pk, increment, note: 'ລະຫັດຊຳລະຄ່າຮຽນ']
+  RegisterID varchar(10) [not null, ref: > Register.Register_ID, note: 'ລະຫັດລົງທະບຽນ']
+  UserID varchar(10) [not null, ref: > Users.UserID, note: 'ລະຫັດຜູ້ໃຊ້ລະບົບ']
+  PaymentDate date [not null, note: 'ວັນທີຊຳລະຄ່າຮຽນ']
+  TotalCost int [not null, note: 'ຄ່າຮຽນທັງໝົດ']
+  OldOwe int [not null, note: 'ຍອດຄ້າງເກົ່າ']
+  Pay int [not null, note: 'ຈຳນວນຊຳລະ']
+  Status varchar(50) [not null, note: 'ສະຖານະ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຊຳລະຄ່າຮຽນ'
+}
+
+Table StudentRoom {
+  STR_ID int [pk, increment, note: 'ລະຫັດຈັດຫ້ອງຮຽນ']
+  ClassID int [not null, ref: > Classroom.ClassID, note: 'ລະຫັດຫ້ອງຮຽນ']
+  ST_ID varchar(10) [not null, ref: > Student.ST_ID, note: 'ລະຫັດນັກຮຽນ']
+  Status varchar(30) [not null, note: 'ສະຖານະການຮຽນ']
+  RegisterID varchar(10) [not null, ref: > Register.Register_ID, note: 'ລະຫັດລົງທະບຽນ']
+  Year varchar(20) [not null, note: 'ສົກຮຽນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນນັກຮຽນປະຈຳຫ້ອງ'
+}
+
+Table Score {
+  ScoreID int [pk, increment, note: 'ລະຫັດຄະແນນ']
+  ST_ID varchar(10) [not null, ref: > Student.ST_ID, note: 'ລະຫັດນັກຮຽນ']
+  ClassID int [not null, ref: > Classroom.ClassID, note: 'ລະຫັດຫ້ອງຮຽນ']
+  SubjectID varchar(10) [not null, ref: > Subjects.SubjectID, note: 'ລະຫັດວິຊາ']
+  Year varchar(20) [not null, note: 'ປີຮຽນ']
+  Month varchar(20) [not null, note: 'ເດືອນ/ພາກຮຽນ']
+  Score float [not null, note: 'ຄະແນນ']
+  isDelete bit [not null, default: 0, note: 'ສະຖານະການລົບ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຄະແນນ'
+}
+
+Table Track {
+  TrackID int [pk, increment, note: 'ລະຫັດຕິດຕາມ']
+  ST_ID varchar(10) [not null, ref: > Student.ST_ID, note: 'ລະຫັດນັກຮຽນ']
+  ClassID int [not null, ref: > Classroom.ClassID, note: 'ລະຫັດຫ້ອງຮຽນ']
+  UserID varchar(10) [not null, ref: > Users.UserID, note: 'ລະຫັດຜູ້ບັນທຶກ']
+  Year varchar(20) [not null, note: 'ສົກຮຽນ']
+  Month varchar(50) [not null, note: 'ເດືອນ']
+  AbsentAmount int [not null, default: 0, note: 'ຈຳນວນວັນຂາດ']
+  ReasomAmount int [not null, default: 0, note: 'ຈຳນວນເຫດຜົນ']
+  Note: 'ຕາຕະລາງຂໍ້ມູນຕິດຕາມນັກຮຽນຂາດ'
+}

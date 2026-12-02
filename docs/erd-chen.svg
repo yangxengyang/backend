@@ -1,0 +1,729 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3100 3700" width="3100" height="3700">
+<style>
+  text { font-family: 'Noto Sans Lao', 'Phetsarath OT', 'Segoe UI', Arial, sans-serif; fill: #111; }
+  .title { font-size: 34px; font-weight: 700; }
+  .subtitle { font-size: 20px; fill: #444; }
+  .entity-box { fill: #e8eef5; stroke: #1f2937; stroke-width: 2.2; }
+  .entity-text { font-size: 16px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  .attr-oval { fill: #f9fafb; stroke: #374151; stroke-width: 1.4; }
+  .attr-oval-pk { fill: #eef2ff; stroke: #1e3a8a; stroke-width: 1.8; }
+  .attr-text { font-size: 12px; text-anchor: middle; dominant-baseline: central; }
+  .attr-pk { font-weight: 700; text-decoration: underline; }
+  .attr-fk { font-style: italic; fill: #1e40af; }
+  .attr-line { stroke: #6b7280; stroke-width: 1.2; fill: none; }
+  .rel-line { stroke: #1f2937; stroke-width: 1.8; fill: none; stroke-linejoin: round; }
+  .diamond { fill: #fef9c3; stroke: #1f2937; stroke-width: 1.8; }
+  .diamond-text { font-size: 12px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+  .card-bg { fill: #ffffff; }
+  .card-text { font-size: 13px; font-weight: 700; fill: #b91c1c; text-anchor: middle; dominant-baseline: central; }
+  .legend-box { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+  .legend-text { font-size: 15px; dominant-baseline: central; }
+</style>
+<rect x="0" y="0" width="3100" height="3700" fill="#ffffff" />
+<text x="1550" y="72" text-anchor="middle" class="title">ແຜນວາດຄວາມສຳພັນຂອງຂໍ້ມູນ (Chen ER Diagram)</text>
+<text x="1550" y="110" text-anchor="middle" class="subtitle">ລະບົບຄຸ້ມຄອງໂຮງຮຽນ (Somsamai_School-db) — 20 ຕາຕະລາງ / 30 ຄວາມສຳພັນ</text>
+<rect x="810" y="135" width="1480" height="52" rx="8" class="legend-box" />
+<rect x="850" y="149" width="76" height="24" rx="2" class="entity-box" />
+<text x="888" y="161" class="attr-text" font-weight="700">Entity</text>
+<text x="940" y="161" class="legend-text">= ຕາຕະລາງ (20)</text>
+<ellipse cx="1155" cy="161" rx="44" ry="13" class="attr-oval-pk" />
+<text x="1155" y="161" class="attr-text attr-pk">PK</text>
+<text x="1212" y="161" class="legend-text">= Primary Key</text>
+<ellipse cx="1415" cy="161" rx="44" ry="13" class="attr-oval" />
+<text x="1415" y="161" class="attr-text attr-fk">FK</text>
+<text x="1472" y="161" class="legend-text">= Foreign Key</text>
+<polygon points="1690,145 1732,161 1690,177 1648,161" class="diamond" />
+<text x="1690" y="161" class="diamond-text">Has</text>
+<text x="1745" y="161" class="legend-text">= ຄວາມສຳພັນ (30)</text>
+<text x="1975" y="161" class="card-text" font-size="15">1 / M / 0..1</text>
+<text x="2035" y="161" class="legend-text">= ອັດຕາສ່ວນຄວາມສຳພັນ</text>
+<g id="relationships-lines">
+<path d="M504,400 L805,400" class="rel-line" />
+<path d="M805,400 L1106,400" class="rel-line" />
+<path d="M1254,400 L1555,400" class="rel-line" />
+<path d="M1555,400 L1856,400" class="rel-line" />
+<path d="M1890,422 L1890,680 L1180,680" class="rel-line" />
+<path d="M1180,680 L430,680 L430,1058" class="rel-line" />
+<path d="M1915,422 L1915,745 L1880,745" class="rel-line" />
+<path d="M1880,745 L1880,1058 L1880,1058" class="rel-line" />
+<path d="M1945,422 L1945,745 L1990,745" class="rel-line" />
+<path d="M1990,745 L1990,1058 L1980,1058" class="rel-line" />
+<path d="M1975,422 L1975,650 L2300,650 L2300,1080" class="rel-line" />
+<path d="M2300,1080 L2300,1455 L1955,1455 L1955,1758" class="rel-line" />
+<path d="M504,1080 L805,1080" class="rel-line" />
+<path d="M805,1080 L1106,1080" class="rel-line" />
+<path d="M1856,1080 L1555,1080" class="rel-line" />
+<path d="M1555,1080 L1254,1080" class="rel-line" />
+<path d="M2680,422 L2680,740" class="rel-line" />
+<path d="M2680,740 L2680,1058" class="rel-line" />
+<path d="M2680,1758 L2680,1430" class="rel-line" />
+<path d="M2680,1430 L2680,1102" class="rel-line" />
+<path d="M2004,1780 L2305,1780" class="rel-line" />
+<path d="M2305,1780 L2606,1780" class="rel-line" />
+<path d="M430,1802 L430,2130" class="rel-line" />
+<path d="M430,2130 L430,2458" class="rel-line" />
+<path d="M430,2502 L430,2830" class="rel-line" />
+<path d="M430,2830 L430,3158" class="rel-line" />
+<path d="M504,2480 L805,2480" class="rel-line" />
+<path d="M805,2480 L1106,2480" class="rel-line" />
+<path d="M1180,1802 L1180,2130" class="rel-line" />
+<path d="M1180,2130 L1180,2458" class="rel-line" />
+<path d="M1930,1802 L1930,2130" class="rel-line" />
+<path d="M1930,2130 L1930,2458" class="rel-line" />
+<path d="M1220,1802 L1220,2130 L1555,2130" class="rel-line" />
+<path d="M1555,2130 L1890,2130 L1890,2458" class="rel-line" />
+<path d="M2680,1802 L2680,2130" class="rel-line" />
+<path d="M2680,2130 L2680,2458" class="rel-line" />
+<path d="M1856,3180 L1555,3180" class="rel-line" />
+<path d="M1555,3180 L1254,3180" class="rel-line" />
+<path d="M2004,3180 L2305,3180" class="rel-line" />
+<path d="M2305,3180 L2606,3180" class="rel-line" />
+<path d="M1880,1102 L1880,1410 L805,1410" class="rel-line" />
+<path d="M805,1410 L805,2195 L475,2195 L475,2458" class="rel-line" />
+<path d="M1915,1102 L1915,1465 L1535,1465" class="rel-line" />
+<path d="M1535,1465 L1535,2195 L1225,2195 L1225,2458" class="rel-line" />
+<path d="M1945,1102 L1945,1440 L1575,1440 L1575,2810" class="rel-line" />
+<path d="M1575,2810 L1225,2810 L1225,3158" class="rel-line" />
+<path d="M1980,1102 L1980,1495 L2330,1495" class="rel-line" />
+<path d="M2330,1495 L2330,2195 L2635,2195 L2635,2458" class="rel-line" />
+<path d="M1135,1802 L1135,2095 L825,2095 L825,2830" class="rel-line" />
+<path d="M825,2830 L1135,2830 L1135,3158" class="rel-line" />
+<path d="M1225,1758 L1225,1525 L2285,1525 L2285,2080" class="rel-line" />
+<path d="M2285,2080 L2615,2080 L2615,2458" class="rel-line" />
+<path d="M1240,1802 L1240,2065 L1510,2065 L1510,2875 L1535,2875" class="rel-line" />
+<path d="M1535,2875 L2635,2875 L2635,3158" class="rel-line" />
+<path d="M1975,1802 L1975,2065 L2305,2065 L2305,2825" class="rel-line" />
+<path d="M2305,2825 L2680,2825 L2680,3158" class="rel-line" />
+<path d="M2754,1780 L3025,1780 L3025,3550 L90,3550 L90,2130" class="rel-line" />
+<path d="M90,2130 L385,2130 L385,2458" class="rel-line" />
+<path d="M2730,1802 L2730,2065 L2985,2065 L2985,3500 L1555,3500" class="rel-line" />
+<path d="M1555,3500 L430,3500 L430,3202" class="rel-line" />
+</g>
+<g id="entities">
+<line x1="370" y1="400" x2="329" y2="382.5" class="attr-line" />
+<line x1="370" y1="400" x2="329" y2="417.5" class="attr-line" />
+<line x1="490" y1="400" x2="531" y2="400" class="attr-line" />
+<ellipse cx="265" cy="382.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="265" y="382.5" class="attr-text attr-pk">ProvinceID</text>
+<ellipse cx="265" cy="417.5" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="417.5" class="attr-text">ProvinceName</text>
+<ellipse cx="595" cy="400" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="400" class="attr-text">isDelete</text>
+<rect x="356" y="378" width="148" height="44" rx="4" class="entity-box" />
+<text x="430" y="400" class="entity-text">Province</text>
+<line x1="1120" y1="400" x2="1079" y2="382.5" class="attr-line" />
+<line x1="1120" y1="400" x2="1079" y2="417.5" class="attr-line" />
+<line x1="1240" y1="400" x2="1281" y2="382.5" class="attr-line" />
+<line x1="1240" y1="400" x2="1281" y2="417.5" class="attr-line" />
+<ellipse cx="1015" cy="382.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1015" y="382.5" class="attr-text attr-pk">DistrictID</text>
+<ellipse cx="1015" cy="417.5" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="417.5" class="attr-text attr-fk">ProvinceID</text>
+<ellipse cx="1345" cy="382.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="382.5" class="attr-text">DistrictName</text>
+<ellipse cx="1345" cy="417.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="417.5" class="attr-text">isDelete</text>
+<rect x="1106" y="378" width="148" height="44" rx="4" class="entity-box" />
+<text x="1180" y="400" class="entity-text">District</text>
+<line x1="1870" y1="400" x2="1829" y2="382.5" class="attr-line" />
+<line x1="1870" y1="400" x2="1829" y2="417.5" class="attr-line" />
+<line x1="1990" y1="400" x2="2031" y2="382.5" class="attr-line" />
+<line x1="1990" y1="400" x2="2031" y2="417.5" class="attr-line" />
+<ellipse cx="1765" cy="382.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1765" y="382.5" class="attr-text attr-pk">VillageID</text>
+<ellipse cx="1765" cy="417.5" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="417.5" class="attr-text attr-fk">DistrictID</text>
+<ellipse cx="2095" cy="382.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="382.5" class="attr-text">VillageName</text>
+<ellipse cx="2095" cy="417.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="417.5" class="attr-text">isDelete</text>
+<rect x="1856" y="378" width="148" height="44" rx="4" class="entity-box" />
+<text x="1930" y="400" class="entity-text">Village</text>
+<line x1="2620" y1="400" x2="2579" y2="382.5" class="attr-line" />
+<line x1="2620" y1="400" x2="2579" y2="417.5" class="attr-line" />
+<line x1="2740" y1="400" x2="2781" y2="382.5" class="attr-line" />
+<line x1="2740" y1="400" x2="2781" y2="417.5" class="attr-line" />
+<ellipse cx="2515" cy="382.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="2515" y="382.5" class="attr-text attr-pk">RoleID</text>
+<ellipse cx="2515" cy="417.5" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="417.5" class="attr-text">RoleName</text>
+<ellipse cx="2845" cy="382.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="382.5" class="attr-text">Description</text>
+<ellipse cx="2845" cy="417.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="417.5" class="attr-text">isDelete</text>
+<rect x="2606" y="378" width="148" height="44" rx="4" class="entity-box" />
+<text x="2680" y="400" class="entity-text">Role</text>
+<line x1="370" y1="1080" x2="329" y2="1010" class="attr-line" />
+<line x1="370" y1="1080" x2="329" y2="1045" class="attr-line" />
+<line x1="370" y1="1080" x2="329" y2="1080" class="attr-line" />
+<line x1="370" y1="1080" x2="329" y2="1115" class="attr-line" />
+<line x1="370" y1="1080" x2="329" y2="1150" class="attr-line" />
+<line x1="490" y1="1080" x2="531" y2="1027.5" class="attr-line" />
+<line x1="490" y1="1080" x2="531" y2="1062.5" class="attr-line" />
+<line x1="490" y1="1080" x2="531" y2="1097.5" class="attr-line" />
+<line x1="490" y1="1080" x2="531" y2="1132.5" class="attr-line" />
+<ellipse cx="265" cy="1010" rx="64" ry="15" class="attr-oval-pk" />
+<text x="265" y="1010" class="attr-text attr-pk">ParrentID</text>
+<ellipse cx="265" cy="1045" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="1045" class="attr-text">Name</text>
+<ellipse cx="265" cy="1080" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="1080" class="attr-text">Surname</text>
+<ellipse cx="265" cy="1115" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="1115" class="attr-text">Gender</text>
+<ellipse cx="265" cy="1150" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="1150" class="attr-text">Relationship</text>
+<ellipse cx="595" cy="1027.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="1027.5" class="attr-text">Tel</text>
+<ellipse cx="595" cy="1062.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="1062.5" class="attr-text">Email</text>
+<ellipse cx="595" cy="1097.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="1097.5" class="attr-text attr-fk">VillageID</text>
+<ellipse cx="595" cy="1132.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="1132.5" class="attr-text">isDelete</text>
+<rect x="356" y="1058" width="148" height="44" rx="4" class="entity-box" />
+<text x="430" y="1080" class="entity-text">Parrent</text>
+<line x1="1120" y1="1080" x2="1079" y2="1045" class="attr-line" />
+<line x1="1120" y1="1080" x2="1079" y2="1080" class="attr-line" />
+<line x1="1120" y1="1080" x2="1079" y2="1115" class="attr-line" />
+<line x1="1240" y1="1080" x2="1281" y2="1062.5" class="attr-line" />
+<line x1="1240" y1="1080" x2="1281" y2="1097.5" class="attr-line" />
+<ellipse cx="1015" cy="1045" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1015" y="1045" class="attr-text attr-pk">StudentParrentID</text>
+<ellipse cx="1015" cy="1080" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="1080" class="attr-text attr-fk">ST_ID</text>
+<ellipse cx="1015" cy="1115" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="1115" class="attr-text attr-fk">ParrentID</text>
+<ellipse cx="1345" cy="1062.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="1062.5" class="attr-text">Relationship</text>
+<ellipse cx="1345" cy="1097.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="1097.5" class="attr-text">isDelete</text>
+<rect x="1106" y="1058" width="148" height="44" rx="4" class="entity-box" />
+<text x="1180" y="1080" class="entity-text">StudentParrent</text>
+<line x1="1870" y1="1080" x2="1829" y2="975" class="attr-line" />
+<line x1="1870" y1="1080" x2="1829" y2="1010" class="attr-line" />
+<line x1="1870" y1="1080" x2="1829" y2="1045" class="attr-line" />
+<line x1="1870" y1="1080" x2="1829" y2="1080" class="attr-line" />
+<line x1="1870" y1="1080" x2="1829" y2="1115" class="attr-line" />
+<line x1="1870" y1="1080" x2="1829" y2="1150" class="attr-line" />
+<line x1="1870" y1="1080" x2="1829" y2="1185" class="attr-line" />
+<line x1="1990" y1="1080" x2="2031" y2="992.5" class="attr-line" />
+<line x1="1990" y1="1080" x2="2031" y2="1027.5" class="attr-line" />
+<line x1="1990" y1="1080" x2="2031" y2="1062.5" class="attr-line" />
+<line x1="1990" y1="1080" x2="2031" y2="1097.5" class="attr-line" />
+<line x1="1990" y1="1080" x2="2031" y2="1132.5" class="attr-line" />
+<line x1="1990" y1="1080" x2="2031" y2="1167.5" class="attr-line" />
+<ellipse cx="1765" cy="975" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1765" y="975" class="attr-text attr-pk">ST_ID</text>
+<ellipse cx="1765" cy="1010" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1010" class="attr-text">ST_Gender</text>
+<ellipse cx="1765" cy="1045" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1045" class="attr-text">ST_Name</text>
+<ellipse cx="1765" cy="1080" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1080" class="attr-text">ST_Surname</text>
+<ellipse cx="1765" cy="1115" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1115" class="attr-text">ST_Picture</text>
+<ellipse cx="1765" cy="1150" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1150" class="attr-text">ST_DOB</text>
+<ellipse cx="1765" cy="1185" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1185" class="attr-text">ST_Tel</text>
+<ellipse cx="2095" cy="992.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="992.5" class="attr-text">ST_Email</text>
+<ellipse cx="2095" cy="1027.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1027.5" class="attr-text">ST_Ethnic</text>
+<ellipse cx="2095" cy="1062.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1062.5" class="attr-text">ST_Religion</text>
+<ellipse cx="2095" cy="1097.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1097.5" class="attr-text attr-fk">BirthVillageID</text>
+<ellipse cx="2095" cy="1132.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1132.5" class="attr-text attr-fk">CurrentVillageID</text>
+<ellipse cx="2095" cy="1167.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1167.5" class="attr-text">isDelete</text>
+<rect x="1856" y="1058" width="148" height="44" rx="4" class="entity-box" />
+<text x="1930" y="1080" class="entity-text">Student</text>
+<line x1="2620" y1="1080" x2="2579" y2="1062.5" class="attr-line" />
+<line x1="2620" y1="1080" x2="2579" y2="1097.5" class="attr-line" />
+<line x1="2740" y1="1080" x2="2781" y2="1062.5" class="attr-line" />
+<line x1="2740" y1="1080" x2="2781" y2="1097.5" class="attr-line" />
+<ellipse cx="2515" cy="1062.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="2515" y="1062.5" class="attr-text attr-pk">UserRoleID</text>
+<ellipse cx="2515" cy="1097.5" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="1097.5" class="attr-text attr-fk">UserID</text>
+<ellipse cx="2845" cy="1062.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="1062.5" class="attr-text attr-fk">RoleID</text>
+<ellipse cx="2845" cy="1097.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="1097.5" class="attr-text">isDelete</text>
+<rect x="2606" y="1058" width="148" height="44" rx="4" class="entity-box" />
+<text x="2680" y="1080" class="entity-text">UserRole</text>
+<line x1="370" y1="1780" x2="329" y2="1762.5" class="attr-line" />
+<line x1="370" y1="1780" x2="329" y2="1797.5" class="attr-line" />
+<line x1="490" y1="1780" x2="531" y2="1762.5" class="attr-line" />
+<line x1="490" y1="1780" x2="531" y2="1797.5" class="attr-line" />
+<ellipse cx="265" cy="1762.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="265" y="1762.5" class="attr-text attr-pk">FeeID</text>
+<ellipse cx="265" cy="1797.5" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="1797.5" class="attr-text">Level</text>
+<ellipse cx="595" cy="1762.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="1762.5" class="attr-text">Cost</text>
+<ellipse cx="595" cy="1797.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="1797.5" class="attr-text">isDelete</text>
+<rect x="356" y="1758" width="148" height="44" rx="4" class="entity-box" />
+<text x="430" y="1780" class="entity-text">SchoolFee</text>
+<line x1="1120" y1="1780" x2="1079" y2="1745" class="attr-line" />
+<line x1="1120" y1="1780" x2="1079" y2="1780" class="attr-line" />
+<line x1="1120" y1="1780" x2="1079" y2="1815" class="attr-line" />
+<line x1="1240" y1="1780" x2="1281" y2="1762.5" class="attr-line" />
+<line x1="1240" y1="1780" x2="1281" y2="1797.5" class="attr-line" />
+<ellipse cx="1015" cy="1745" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1015" y="1745" class="attr-text attr-pk">ClassID</text>
+<ellipse cx="1015" cy="1780" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="1780" class="attr-text">ClassName</text>
+<ellipse cx="1015" cy="1815" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="1815" class="attr-text">Contain</text>
+<ellipse cx="1345" cy="1762.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="1762.5" class="attr-text">Level</text>
+<ellipse cx="1345" cy="1797.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="1797.5" class="attr-text">isDelete</text>
+<rect x="1106" y="1758" width="148" height="44" rx="4" class="entity-box" />
+<text x="1180" y="1780" class="entity-text">Classroom</text>
+<line x1="1870" y1="1780" x2="1829" y2="1675" class="attr-line" />
+<line x1="1870" y1="1780" x2="1829" y2="1710" class="attr-line" />
+<line x1="1870" y1="1780" x2="1829" y2="1745" class="attr-line" />
+<line x1="1870" y1="1780" x2="1829" y2="1780" class="attr-line" />
+<line x1="1870" y1="1780" x2="1829" y2="1815" class="attr-line" />
+<line x1="1870" y1="1780" x2="1829" y2="1850" class="attr-line" />
+<line x1="1870" y1="1780" x2="1829" y2="1885" class="attr-line" />
+<line x1="1990" y1="1780" x2="2031" y2="1675" class="attr-line" />
+<line x1="1990" y1="1780" x2="2031" y2="1710" class="attr-line" />
+<line x1="1990" y1="1780" x2="2031" y2="1745" class="attr-line" />
+<line x1="1990" y1="1780" x2="2031" y2="1780" class="attr-line" />
+<line x1="1990" y1="1780" x2="2031" y2="1815" class="attr-line" />
+<line x1="1990" y1="1780" x2="2031" y2="1850" class="attr-line" />
+<line x1="1990" y1="1780" x2="2031" y2="1885" class="attr-line" />
+<ellipse cx="1765" cy="1675" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1765" y="1675" class="attr-text attr-pk">TCH_ID</text>
+<ellipse cx="1765" cy="1710" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1710" class="attr-text">TCH_Gender</text>
+<ellipse cx="1765" cy="1745" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1745" class="attr-text">TCH_Name</text>
+<ellipse cx="1765" cy="1780" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1780" class="attr-text">TCH_Surname</text>
+<ellipse cx="1765" cy="1815" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1815" class="attr-text">TCH_Picture</text>
+<ellipse cx="1765" cy="1850" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1850" class="attr-text">TCH_DOB</text>
+<ellipse cx="1765" cy="1885" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="1885" class="attr-text">TCH_Tel</text>
+<ellipse cx="2095" cy="1675" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1675" class="attr-text">TCH_Email</text>
+<ellipse cx="2095" cy="1710" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1710" class="attr-text">TCH_Ethnic</text>
+<ellipse cx="2095" cy="1745" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1745" class="attr-text">TCH_Religion</text>
+<ellipse cx="2095" cy="1780" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1780" class="attr-text">Degree</text>
+<ellipse cx="2095" cy="1815" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1815" class="attr-text">Major</text>
+<ellipse cx="2095" cy="1850" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1850" class="attr-text attr-fk">VillageID</text>
+<ellipse cx="2095" cy="1885" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="1885" class="attr-text">isDelete</text>
+<rect x="1856" y="1758" width="148" height="44" rx="4" class="entity-box" />
+<text x="1930" y="1780" class="entity-text">Teacher</text>
+<line x1="2620" y1="1780" x2="2579" y2="1745" class="attr-line" />
+<line x1="2620" y1="1780" x2="2579" y2="1780" class="attr-line" />
+<line x1="2620" y1="1780" x2="2579" y2="1815" class="attr-line" />
+<line x1="2740" y1="1780" x2="2781" y2="1745" class="attr-line" />
+<line x1="2740" y1="1780" x2="2781" y2="1780" class="attr-line" />
+<line x1="2740" y1="1780" x2="2781" y2="1815" class="attr-line" />
+<ellipse cx="2515" cy="1745" rx="64" ry="15" class="attr-oval-pk" />
+<text x="2515" y="1745" class="attr-text attr-pk">UserID</text>
+<ellipse cx="2515" cy="1780" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="1780" class="attr-text attr-fk">TCH_ID</text>
+<ellipse cx="2515" cy="1815" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="1815" class="attr-text">UserName</text>
+<ellipse cx="2845" cy="1745" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="1745" class="attr-text">Password</text>
+<ellipse cx="2845" cy="1780" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="1780" class="attr-text">RefreshToken</text>
+<ellipse cx="2845" cy="1815" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="1815" class="attr-text">isDelete</text>
+<rect x="2606" y="1758" width="148" height="44" rx="4" class="entity-box" />
+<text x="2680" y="1780" class="entity-text">Users</text>
+<line x1="370" y1="2480" x2="329" y2="2375" class="attr-line" />
+<line x1="370" y1="2480" x2="329" y2="2410" class="attr-line" />
+<line x1="370" y1="2480" x2="329" y2="2445" class="attr-line" />
+<line x1="370" y1="2480" x2="329" y2="2480" class="attr-line" />
+<line x1="370" y1="2480" x2="329" y2="2515" class="attr-line" />
+<line x1="370" y1="2480" x2="329" y2="2550" class="attr-line" />
+<line x1="370" y1="2480" x2="329" y2="2585" class="attr-line" />
+<line x1="490" y1="2480" x2="531" y2="2392.5" class="attr-line" />
+<line x1="490" y1="2480" x2="531" y2="2427.5" class="attr-line" />
+<line x1="490" y1="2480" x2="531" y2="2462.5" class="attr-line" />
+<line x1="490" y1="2480" x2="531" y2="2497.5" class="attr-line" />
+<line x1="490" y1="2480" x2="531" y2="2532.5" class="attr-line" />
+<line x1="490" y1="2480" x2="531" y2="2567.5" class="attr-line" />
+<ellipse cx="265" cy="2375" rx="64" ry="15" class="attr-oval-pk" />
+<text x="265" y="2375" class="attr-text attr-pk">Register_ID</text>
+<ellipse cx="265" cy="2410" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="2410" class="attr-text attr-fk">ST_ID</text>
+<ellipse cx="265" cy="2445" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="2445" class="attr-text attr-fk">UserID</text>
+<ellipse cx="265" cy="2480" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="2480" class="attr-text attr-fk">FeeID</text>
+<ellipse cx="265" cy="2515" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="2515" class="attr-text">Year</text>
+<ellipse cx="265" cy="2550" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="2550" class="attr-text">Level</text>
+<ellipse cx="265" cy="2585" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="2585" class="attr-text">RegisterDate</text>
+<ellipse cx="595" cy="2392.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="2392.5" class="attr-text">TotalCost</text>
+<ellipse cx="595" cy="2427.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="2427.5" class="attr-text">isPaid</text>
+<ellipse cx="595" cy="2462.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="2462.5" class="attr-text">Paid</text>
+<ellipse cx="595" cy="2497.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="2497.5" class="attr-text">Owe</text>
+<ellipse cx="595" cy="2532.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="2532.5" class="attr-text">isOwe</text>
+<ellipse cx="595" cy="2567.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="2567.5" class="attr-text">isDelete</text>
+<rect x="356" y="2458" width="148" height="44" rx="4" class="entity-box" />
+<text x="430" y="2480" class="entity-text">Register</text>
+<line x1="1120" y1="2480" x2="1079" y2="2427.5" class="attr-line" />
+<line x1="1120" y1="2480" x2="1079" y2="2462.5" class="attr-line" />
+<line x1="1120" y1="2480" x2="1079" y2="2497.5" class="attr-line" />
+<line x1="1120" y1="2480" x2="1079" y2="2532.5" class="attr-line" />
+<line x1="1240" y1="2480" x2="1281" y2="2445" class="attr-line" />
+<line x1="1240" y1="2480" x2="1281" y2="2480" class="attr-line" />
+<line x1="1240" y1="2480" x2="1281" y2="2515" class="attr-line" />
+<ellipse cx="1015" cy="2427.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1015" y="2427.5" class="attr-text attr-pk">STR_ID</text>
+<ellipse cx="1015" cy="2462.5" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="2462.5" class="attr-text attr-fk">ClassID</text>
+<ellipse cx="1015" cy="2497.5" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="2497.5" class="attr-text attr-fk">ST_ID</text>
+<ellipse cx="1015" cy="2532.5" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="2532.5" class="attr-text attr-fk">RegisterID</text>
+<ellipse cx="1345" cy="2445" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="2445" class="attr-text">Status</text>
+<ellipse cx="1345" cy="2480" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="2480" class="attr-text">Year</text>
+<ellipse cx="1345" cy="2515" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="2515" class="attr-text">isDelete</text>
+<rect x="1106" y="2458" width="148" height="44" rx="4" class="entity-box" />
+<text x="1180" y="2480" class="entity-text">StudentRoom</text>
+<line x1="1870" y1="2480" x2="1829" y2="2445" class="attr-line" />
+<line x1="1870" y1="2480" x2="1829" y2="2480" class="attr-line" />
+<line x1="1870" y1="2480" x2="1829" y2="2515" class="attr-line" />
+<line x1="1990" y1="2480" x2="2031" y2="2462.5" class="attr-line" />
+<line x1="1990" y1="2480" x2="2031" y2="2497.5" class="attr-line" />
+<ellipse cx="1765" cy="2445" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1765" y="2445" class="attr-text attr-pk">TCR_ID</text>
+<ellipse cx="1765" cy="2480" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="2480" class="attr-text attr-fk">ClassID</text>
+<ellipse cx="1765" cy="2515" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="2515" class="attr-text attr-fk">TCH_ID</text>
+<ellipse cx="2095" cy="2462.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="2462.5" class="attr-text">Year</text>
+<ellipse cx="2095" cy="2497.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="2497.5" class="attr-text">isDelete</text>
+<rect x="1856" y="2458" width="148" height="44" rx="4" class="entity-box" />
+<text x="1930" y="2480" class="entity-text">TeacherRoom</text>
+<line x1="2620" y1="2480" x2="2579" y2="2427.5" class="attr-line" />
+<line x1="2620" y1="2480" x2="2579" y2="2462.5" class="attr-line" />
+<line x1="2620" y1="2480" x2="2579" y2="2497.5" class="attr-line" />
+<line x1="2620" y1="2480" x2="2579" y2="2532.5" class="attr-line" />
+<line x1="2740" y1="2480" x2="2781" y2="2427.5" class="attr-line" />
+<line x1="2740" y1="2480" x2="2781" y2="2462.5" class="attr-line" />
+<line x1="2740" y1="2480" x2="2781" y2="2497.5" class="attr-line" />
+<line x1="2740" y1="2480" x2="2781" y2="2532.5" class="attr-line" />
+<ellipse cx="2515" cy="2427.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="2515" y="2427.5" class="attr-text attr-pk">TrackID</text>
+<ellipse cx="2515" cy="2462.5" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="2462.5" class="attr-text attr-fk">ST_ID</text>
+<ellipse cx="2515" cy="2497.5" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="2497.5" class="attr-text attr-fk">ClassID</text>
+<ellipse cx="2515" cy="2532.5" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="2532.5" class="attr-text attr-fk">UserID</text>
+<ellipse cx="2845" cy="2427.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="2427.5" class="attr-text">Year</text>
+<ellipse cx="2845" cy="2462.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="2462.5" class="attr-text">Month</text>
+<ellipse cx="2845" cy="2497.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="2497.5" class="attr-text">AbsentAmount</text>
+<ellipse cx="2845" cy="2532.5" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="2532.5" class="attr-text">ReasomAmount</text>
+<rect x="2606" y="2458" width="148" height="44" rx="4" class="entity-box" />
+<text x="2680" y="2480" class="entity-text">Track</text>
+<line x1="370" y1="3180" x2="329" y2="3127.5" class="attr-line" />
+<line x1="370" y1="3180" x2="329" y2="3162.5" class="attr-line" />
+<line x1="370" y1="3180" x2="329" y2="3197.5" class="attr-line" />
+<line x1="370" y1="3180" x2="329" y2="3232.5" class="attr-line" />
+<line x1="490" y1="3180" x2="531" y2="3127.5" class="attr-line" />
+<line x1="490" y1="3180" x2="531" y2="3162.5" class="attr-line" />
+<line x1="490" y1="3180" x2="531" y2="3197.5" class="attr-line" />
+<line x1="490" y1="3180" x2="531" y2="3232.5" class="attr-line" />
+<ellipse cx="265" cy="3127.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="265" y="3127.5" class="attr-text attr-pk">PaymentID</text>
+<ellipse cx="265" cy="3162.5" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="3162.5" class="attr-text attr-fk">RegisterID</text>
+<ellipse cx="265" cy="3197.5" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="3197.5" class="attr-text attr-fk">UserID</text>
+<ellipse cx="265" cy="3232.5" rx="64" ry="15" class="attr-oval" />
+<text x="265" y="3232.5" class="attr-text">PaymentDate</text>
+<ellipse cx="595" cy="3127.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="3127.5" class="attr-text">TotalCost</text>
+<ellipse cx="595" cy="3162.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="3162.5" class="attr-text">OldOwe</text>
+<ellipse cx="595" cy="3197.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="3197.5" class="attr-text">Pay</text>
+<ellipse cx="595" cy="3232.5" rx="64" ry="15" class="attr-oval" />
+<text x="595" y="3232.5" class="attr-text">Status</text>
+<rect x="356" y="3158" width="148" height="44" rx="4" class="entity-box" />
+<text x="430" y="3180" class="entity-text">Payment</text>
+<line x1="1120" y1="3180" x2="1079" y2="3127.5" class="attr-line" />
+<line x1="1120" y1="3180" x2="1079" y2="3162.5" class="attr-line" />
+<line x1="1120" y1="3180" x2="1079" y2="3197.5" class="attr-line" />
+<line x1="1120" y1="3180" x2="1079" y2="3232.5" class="attr-line" />
+<line x1="1240" y1="3180" x2="1281" y2="3127.5" class="attr-line" />
+<line x1="1240" y1="3180" x2="1281" y2="3162.5" class="attr-line" />
+<line x1="1240" y1="3180" x2="1281" y2="3197.5" class="attr-line" />
+<line x1="1240" y1="3180" x2="1281" y2="3232.5" class="attr-line" />
+<ellipse cx="1015" cy="3127.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1015" y="3127.5" class="attr-text attr-pk">ScoreID</text>
+<ellipse cx="1015" cy="3162.5" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="3162.5" class="attr-text attr-fk">ST_ID</text>
+<ellipse cx="1015" cy="3197.5" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="3197.5" class="attr-text attr-fk">ClassID</text>
+<ellipse cx="1015" cy="3232.5" rx="64" ry="15" class="attr-oval" />
+<text x="1015" y="3232.5" class="attr-text attr-fk">SubjectID</text>
+<ellipse cx="1345" cy="3127.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="3127.5" class="attr-text">Year</text>
+<ellipse cx="1345" cy="3162.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="3162.5" class="attr-text">Month</text>
+<ellipse cx="1345" cy="3197.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="3197.5" class="attr-text">Score</text>
+<ellipse cx="1345" cy="3232.5" rx="64" ry="15" class="attr-oval" />
+<text x="1345" y="3232.5" class="attr-text">isDelete</text>
+<rect x="1106" y="3158" width="148" height="44" rx="4" class="entity-box" />
+<text x="1180" y="3180" class="entity-text">Score</text>
+<line x1="1870" y1="3180" x2="1829" y2="3162.5" class="attr-line" />
+<line x1="1870" y1="3180" x2="1829" y2="3197.5" class="attr-line" />
+<line x1="1990" y1="3180" x2="2031" y2="3162.5" class="attr-line" />
+<line x1="1990" y1="3180" x2="2031" y2="3197.5" class="attr-line" />
+<ellipse cx="1765" cy="3162.5" rx="64" ry="15" class="attr-oval-pk" />
+<text x="1765" y="3162.5" class="attr-text attr-pk">SubjectID</text>
+<ellipse cx="1765" cy="3197.5" rx="64" ry="15" class="attr-oval" />
+<text x="1765" y="3197.5" class="attr-text">SubjectName</text>
+<ellipse cx="2095" cy="3162.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="3162.5" class="attr-text">Level</text>
+<ellipse cx="2095" cy="3197.5" rx="64" ry="15" class="attr-oval" />
+<text x="2095" y="3197.5" class="attr-text">isDelete</text>
+<rect x="1856" y="3158" width="148" height="44" rx="4" class="entity-box" />
+<text x="1930" y="3180" class="entity-text">Subjects</text>
+<line x1="2620" y1="3180" x2="2579" y2="3145" class="attr-line" />
+<line x1="2620" y1="3180" x2="2579" y2="3180" class="attr-line" />
+<line x1="2620" y1="3180" x2="2579" y2="3215" class="attr-line" />
+<line x1="2740" y1="3180" x2="2781" y2="3145" class="attr-line" />
+<line x1="2740" y1="3180" x2="2781" y2="3180" class="attr-line" />
+<line x1="2740" y1="3180" x2="2781" y2="3215" class="attr-line" />
+<ellipse cx="2515" cy="3145" rx="64" ry="15" class="attr-oval-pk" />
+<text x="2515" y="3145" class="attr-text attr-pk">TeachID</text>
+<ellipse cx="2515" cy="3180" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="3180" class="attr-text attr-fk">SubjectID</text>
+<ellipse cx="2515" cy="3215" rx="64" ry="15" class="attr-oval" />
+<text x="2515" y="3215" class="attr-text attr-fk">TCH_ID</text>
+<ellipse cx="2845" cy="3145" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="3145" class="attr-text attr-fk">ClassID</text>
+<ellipse cx="2845" cy="3180" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="3180" class="attr-text">Year</text>
+<ellipse cx="2845" cy="3215" rx="64" ry="15" class="attr-oval" />
+<text x="2845" y="3215" class="attr-text">isDelete</text>
+<rect x="2606" y="3158" width="148" height="44" rx="4" class="entity-box" />
+<text x="2680" y="3180" class="entity-text">Teach</text>
+</g>
+<g id="relationships-diamonds">
+<polygon points="805,378 847,400 805,422 763,400" class="diamond" />
+<text x="805" y="400" class="diamond-text">Has</text>
+<rect x="518" y="381" width="28" height="18" rx="4" class="card-bg" />
+<text x="532" y="390" class="card-text">1</text>
+<rect x="1062" y="381" width="32" height="18" rx="4" class="card-bg" />
+<text x="1078" y="390" class="card-text">M</text>
+<polygon points="1555,378 1597,400 1555,422 1513,400" class="diamond" />
+<text x="1555" y="400" class="diamond-text">Has</text>
+<rect x="1268" y="381" width="28" height="18" rx="4" class="card-bg" />
+<text x="1282" y="390" class="card-text">1</text>
+<rect x="1812" y="381" width="32" height="18" rx="4" class="card-bg" />
+<text x="1828" y="390" class="card-text">M</text>
+<polygon points="1180,658 1222,680 1180,702 1138,680" class="diamond" />
+<text x="1180" y="680" class="diamond-text">Live</text>
+<rect x="1890" y="441" width="28" height="18" rx="4" class="card-bg" />
+<text x="1904" y="450" class="card-text">1</text>
+<rect x="428" y="1021" width="32" height="18" rx="4" class="card-bg" />
+<text x="444" y="1030" class="card-text">M</text>
+<polygon points="1880,723 1922,745 1880,767 1838,745" class="diamond" />
+<text x="1880" y="745" class="diamond-text">Birth</text>
+<rect x="1915" y="441" width="28" height="18" rx="4" class="card-bg" />
+<text x="1929" y="450" class="card-text">1</text>
+<rect x="1864" y="1039" width="32" height="18" rx="4" class="card-bg" />
+<text x="1880" y="1048" class="card-text">M</text>
+<polygon points="1990,723 2032,745 1990,767 1948,745" class="diamond" />
+<text x="1990" y="745" class="diamond-text">Current</text>
+<rect x="1945" y="441" width="28" height="18" rx="4" class="card-bg" />
+<text x="1959" y="450" class="card-text">1</text>
+<rect x="1968.5" y="1039" width="32" height="18" rx="4" class="card-bg" />
+<text x="1984.5" y="1048" class="card-text">M</text>
+<polygon points="2300,1058 2342,1080 2300,1102 2258,1080" class="diamond" />
+<text x="2300" y="1080" class="diamond-text">In</text>
+<rect x="1975" y="441" width="28" height="18" rx="4" class="card-bg" />
+<text x="1989" y="450" class="card-text">1</text>
+<rect x="1953" y="1721" width="32" height="18" rx="4" class="card-bg" />
+<text x="1969" y="1730" class="card-text">M</text>
+<polygon points="805,1058 847,1080 805,1102 763,1080" class="diamond" />
+<text x="805" y="1080" class="diamond-text">Link</text>
+<rect x="518" y="1061" width="28" height="18" rx="4" class="card-bg" />
+<text x="532" y="1070" class="card-text">1</text>
+<rect x="1062" y="1061" width="32" height="18" rx="4" class="card-bg" />
+<text x="1078" y="1070" class="card-text">M</text>
+<polygon points="1555,1058 1597,1080 1555,1102 1513,1080" class="diamond" />
+<text x="1555" y="1080" class="diamond-text">Link</text>
+<rect x="1814" y="1061" width="28" height="18" rx="4" class="card-bg" />
+<text x="1828" y="1070" class="card-text">1</text>
+<rect x="1266" y="1061" width="32" height="18" rx="4" class="card-bg" />
+<text x="1282" y="1070" class="card-text">M</text>
+<polygon points="2680,718 2722,740 2680,762 2638,740" class="diamond" />
+<text x="2680" y="740" class="diamond-text">Has</text>
+<rect x="2680" y="441" width="28" height="18" rx="4" class="card-bg" />
+<text x="2694" y="450" class="card-text">1</text>
+<rect x="2678" y="1021" width="32" height="18" rx="4" class="card-bg" />
+<text x="2694" y="1030" class="card-text">M</text>
+<polygon points="2680,1408 2722,1430 2680,1452 2638,1430" class="diamond" />
+<text x="2680" y="1430" class="diamond-text">Assign</text>
+<rect x="2680" y="1721" width="28" height="18" rx="4" class="card-bg" />
+<text x="2694" y="1730" class="card-text">1</text>
+<rect x="2678" y="1121" width="32" height="18" rx="4" class="card-bg" />
+<text x="2694" y="1130" class="card-text">M</text>
+<polygon points="2305,1758 2347,1780 2305,1802 2263,1780" class="diamond" />
+<text x="2305" y="1780" class="diamond-text">Account</text>
+<rect x="2018" y="1761" width="28" height="18" rx="4" class="card-bg" />
+<text x="2032" y="1770" class="card-text">1</text>
+<rect x="2562" y="1761" width="32" height="18" rx="4" class="card-bg" />
+<text x="2578" y="1770" class="card-text">0..1</text>
+<polygon points="430,2108 472,2130 430,2152 388,2130" class="diamond" />
+<text x="430" y="2130" class="diamond-text">Has</text>
+<rect x="430" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="444" y="1830" class="card-text">1</text>
+<rect x="428" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="444" y="2430" class="card-text">M</text>
+<polygon points="430,2808 472,2830 430,2852 388,2830" class="diamond" />
+<text x="430" y="2830" class="diamond-text">Has</text>
+<rect x="430" y="2521" width="28" height="18" rx="4" class="card-bg" />
+<text x="444" y="2530" class="card-text">1</text>
+<rect x="428" y="3121" width="32" height="18" rx="4" class="card-bg" />
+<text x="444" y="3130" class="card-text">M</text>
+<polygon points="805,2458 847,2480 805,2502 763,2480" class="diamond" />
+<text x="805" y="2480" class="diamond-text">Enroll</text>
+<rect x="518" y="2461" width="28" height="18" rx="4" class="card-bg" />
+<text x="532" y="2470" class="card-text">1</text>
+<rect x="1062" y="2461" width="32" height="18" rx="4" class="card-bg" />
+<text x="1078" y="2470" class="card-text">M</text>
+<polygon points="1180,2108 1222,2130 1180,2152 1138,2130" class="diamond" />
+<text x="1180" y="2130" class="diamond-text">Has</text>
+<rect x="1180" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="1194" y="1830" class="card-text">1</text>
+<rect x="1178" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="1194" y="2430" class="card-text">M</text>
+<polygon points="1930,2108 1972,2130 1930,2152 1888,2130" class="diamond" />
+<text x="1930" y="2130" class="diamond-text">Manage</text>
+<rect x="1930" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="1944" y="1830" class="card-text">1</text>
+<rect x="1928" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="1944" y="2430" class="card-text">M</text>
+<polygon points="1555,2108 1597,2130 1555,2152 1513,2130" class="diamond" />
+<text x="1555" y="2130" class="diamond-text">Has</text>
+<rect x="1220" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="1234" y="1830" class="card-text">1</text>
+<rect x="1888" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="1904" y="2430" class="card-text">M</text>
+<polygon points="2680,2108 2722,2130 2680,2152 2638,2130" class="diamond" />
+<text x="2680" y="2130" class="diamond-text">Record</text>
+<rect x="2680" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="2694" y="1830" class="card-text">1</text>
+<rect x="2678" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="2694" y="2430" class="card-text">M</text>
+<polygon points="1555,3158 1597,3180 1555,3202 1513,3180" class="diamond" />
+<text x="1555" y="3180" class="diamond-text">Has</text>
+<rect x="1814" y="3161" width="28" height="18" rx="4" class="card-bg" />
+<text x="1828" y="3170" class="card-text">1</text>
+<rect x="1266" y="3161" width="32" height="18" rx="4" class="card-bg" />
+<text x="1282" y="3170" class="card-text">M</text>
+<polygon points="2305,3158 2347,3180 2305,3202 2263,3180" class="diamond" />
+<text x="2305" y="3180" class="diamond-text">Has</text>
+<rect x="2018" y="3161" width="28" height="18" rx="4" class="card-bg" />
+<text x="2032" y="3170" class="card-text">1</text>
+<rect x="2562" y="3161" width="32" height="18" rx="4" class="card-bg" />
+<text x="2578" y="3170" class="card-text">M</text>
+<polygon points="805,1388 847,1410 805,1432 763,1410" class="diamond" />
+<text x="805" y="1410" class="diamond-text">Register</text>
+<rect x="1880" y="1121" width="28" height="18" rx="4" class="card-bg" />
+<text x="1894" y="1130" class="card-text">1</text>
+<rect x="473" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="489" y="2430" class="card-text">M</text>
+<polygon points="1535,1443 1577,1465 1535,1487 1493,1465" class="diamond" />
+<text x="1535" y="1465" class="diamond-text">Assign</text>
+<rect x="1915" y="1121" width="28" height="18" rx="4" class="card-bg" />
+<text x="1929" y="1130" class="card-text">1</text>
+<rect x="1223" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="1239" y="2430" class="card-text">M</text>
+<polygon points="1575,2788 1617,2810 1575,2832 1533,2810" class="diamond" />
+<text x="1575" y="2810" class="diamond-text">Obtain</text>
+<rect x="1945" y="1121" width="28" height="18" rx="4" class="card-bg" />
+<text x="1959" y="1130" class="card-text">1</text>
+<rect x="1223" y="3121" width="32" height="18" rx="4" class="card-bg" />
+<text x="1239" y="3130" class="card-text">M</text>
+<polygon points="2330,1473 2372,1495 2330,1517 2288,1495" class="diamond" />
+<text x="2330" y="1495" class="diamond-text">Attend</text>
+<rect x="1980" y="1121" width="28" height="18" rx="4" class="card-bg" />
+<text x="1994" y="1130" class="card-text">1</text>
+<rect x="2633" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="2649" y="2430" class="card-text">M</text>
+<polygon points="825,2808 867,2830 825,2852 783,2830" class="diamond" />
+<text x="825" y="2830" class="diamond-text">Record</text>
+<rect x="1135" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="1149" y="1830" class="card-text">1</text>
+<rect x="1133" y="3121" width="32" height="18" rx="4" class="card-bg" />
+<text x="1149" y="3130" class="card-text">M</text>
+<polygon points="2285,2058 2327,2080 2285,2102 2243,2080" class="diamond" />
+<text x="2285" y="2080" class="diamond-text">Class</text>
+<rect x="1225" y="1721" width="28" height="18" rx="4" class="card-bg" />
+<text x="1239" y="1730" class="card-text">1</text>
+<rect x="2613" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="2629" y="2430" class="card-text">M</text>
+<polygon points="1535,2853 1577,2875 1535,2897 1493,2875" class="diamond" />
+<text x="1535" y="2875" class="diamond-text">Teach</text>
+<rect x="1240" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="1254" y="1830" class="card-text">1</text>
+<rect x="2633" y="3121" width="32" height="18" rx="4" class="card-bg" />
+<text x="2649" y="3130" class="card-text">M</text>
+<polygon points="2305,2803 2347,2825 2305,2847 2263,2825" class="diamond" />
+<text x="2305" y="2825" class="diamond-text">Teach</text>
+<rect x="1975" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="1989" y="1830" class="card-text">1</text>
+<rect x="2678" y="3121" width="32" height="18" rx="4" class="card-bg" />
+<text x="2694" y="3130" class="card-text">M</text>
+<polygon points="90,2108 132,2130 90,2152 48,2130" class="diamond" />
+<text x="90" y="2130" class="diamond-text">Process</text>
+<rect x="2768" y="1761" width="28" height="18" rx="4" class="card-bg" />
+<text x="2782" y="1770" class="card-text">1</text>
+<rect x="383" y="2421" width="32" height="18" rx="4" class="card-bg" />
+<text x="399" y="2430" class="card-text">M</text>
+<polygon points="1555,3478 1597,3500 1555,3522 1513,3500" class="diamond" />
+<text x="1555" y="3500" class="diamond-text">Collect</text>
+<rect x="2730" y="1821" width="28" height="18" rx="4" class="card-bg" />
+<text x="2744" y="1830" class="card-text">1</text>
+<rect x="428" y="3221" width="32" height="18" rx="4" class="card-bg" />
+<text x="444" y="3230" class="card-text">M</text>
+</g>
+<text x="1550" y="3655" text-anchor="middle" class="title" font-size="28">ແຜນວາດ ຄວາມສຳພັນຂອງຂໍ້ມູນ (ER Diagram — 20 ຕາຕະລາງ)</text>
+</svg>
